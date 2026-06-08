@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Contas para Copiar</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Nunito', Arial, sans-serif; background: #f8fafc; color: #1e293b; padding: 32px 40px; }
+
+        .header {
+            display: flex; align-items: center; justify-content: space-between;
+            background: linear-gradient(135deg,#1e40af,#7c3aed);
+            color: #fff; border-radius: 16px; padding: 20px 28px; margin-bottom: 28px;
+        }
+        .header-left { display: flex; align-items: center; gap: 14px; }
+        .header-icon { font-size: 36px; background: rgba(255,255,255,.18); border-radius: 12px;
+                        width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; }
+        .header-title { font-size: 22pt; font-weight: 900; }
+        .header-sub   { font-size: 11pt; opacity: .82; font-weight: 600; margin-top: 2px; }
+        .badge-nivel  { background: rgba(255,255,255,.22); border: 2px solid rgba(255,255,255,.45);
+                         border-radius: 999px; padding: 6px 18px; font-size: 11pt; font-weight: 800; }
+
+        .instrucao {
+            background: #eff6ff; border-left: 5px solid #2563eb; border-radius: 8px;
+            padding: 12px 18px; margin-bottom: 24px; font-size: 11pt; color: #1e40af; font-weight: 700;
+        }
+
+        /* Grade de contas horizontais */
+        .grid-h {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px 28px;
+            margin-bottom: 32px;
+        }
+
+        .conta-linha {
+            display: flex;
+            align-items: center;
+            gap: 0;
+            page-break-inside: avoid;
+            padding: 10px 0 8px;
+            border-bottom: 2px dashed #e2e8f0;
+        }
+        .q-num-h {
+            background: #f1f5f9; color: #64748b;
+            font-size: 8pt; font-weight: 800; border-radius: 6px;
+            padding: 2px 7px; margin-right: 10px; white-space: nowrap;
+            letter-spacing: .3px;
+        }
+        .conta-expr {
+            font-family: 'Courier New', monospace;
+            font-size: 20pt;
+            font-weight: 700;
+            color: #0f172a;
+            white-space: nowrap;
+            letter-spacing: 1px;
+        }
+        .sinal-add { color: #2563eb; }
+        .sinal-sub { color: #dc2626; }
+        .sinal-mul { color: #7c3aed; }
+        .sinal-div { color: #059669; }
+        .igual     { color: #64748b; margin: 0 4px; }
+        .linha-res {
+            display: inline-block;
+            width: 90px;
+            border-bottom: 3px solid #0f172a;
+            vertical-align: bottom;
+            margin-bottom: 3px;
+        }
+
+        /* Gabarito */
+        .page-break { page-break-before: always; }
+        .gab-header { display: flex; align-items: center; gap: 12px; background: #0f172a; color: #fff;
+                       border-radius: 16px; padding: 16px 24px; margin-bottom: 22px; }
+        .gab-icon  { font-size: 26px; }
+        .gab-title { font-size: 18pt; font-weight: 900; }
+        .gab-sub   { font-size: 10pt; opacity: .65; font-weight: 600; }
+
+        .grid-gab {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px 20px;
+        }
+        .gab-item {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 10px 14px;
+            display: flex; align-items: center; gap: 10px;
+        }
+        .gab-badge { font-size: 8pt; font-weight: 800; color: #64748b;
+                      background: #f1f5f9; border-radius: 5px; padding: 2px 6px; white-space: nowrap; }
+        .gab-expr  { font-family: 'Courier New', monospace; font-size: 11pt; color: #374151; }
+        .gab-res   { font-family: 'Courier New', monospace; font-size: 12pt; font-weight: 800; color: #059669; margin-left: auto; }
+
+        .footer    { text-align: center; font-size: 9pt; color: #94a3b8; margin-top: 28px;
+                      padding-top: 12px; border-top: 1px solid #e2e8f0; }
+        @media print { body { background: #fff; padding: 20px; } }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-left">
+            <div class="header-icon">📝</div>
+            <div>
+                <div class="header-title">Contas Mistas</div>
+                <div class="header-sub">9 operações para copiar no caderno</div>
+            </div>
+        </div>
+        <div class="badge-nivel">Fácil</div>
+    </div>
+
+    <div class="instrucao">
+        ✏️ Copie cada conta no caderno e resolva!
+    </div>
+
+    <div class="grid-h">
+    <div class="conta-linha">
+        <span class="q-num-h">Q01</span>
+        <span class="conta-expr">601&nbsp;<span class="sinal-add">+</span>&nbsp;453&nbsp;<span class="igual">=</span>&nbsp;<span class="linha-res">&nbsp;</span></span>
+    </div>
+    <div class="conta-linha">
+        <span class="q-num-h">Q02</span>
+        <span class="conta-expr">942&nbsp;<span class="sinal-sub">−</span>&nbsp;484&nbsp;<span class="igual">=</span>&nbsp;<span class="linha-res">&nbsp;</span></span>
+    </div>
+    <div class="conta-linha">
+        <span class="q-num-h">Q03</span>
+        <span class="conta-expr">46&nbsp;<span class="sinal-mul">×</span>&nbsp;2&nbsp;<span class="igual">=</span>&nbsp;<span class="linha-res">&nbsp;</span></span>
+    </div>
+    <div class="conta-linha">
+        <span class="q-num-h">Q04</span>
+        <span class="conta-expr">132&nbsp;<span class="sinal-div">÷</span>&nbsp;7&nbsp;<span class="igual">=</span>&nbsp;<span class="linha-res">&nbsp;</span></span>
+    </div>
+    <div class="conta-linha">
+        <span class="q-num-h">Q05</span>
+        <span class="conta-expr">249&nbsp;<span class="sinal-add">+</span>&nbsp;802&nbsp;<span class="igual">=</span>&nbsp;<span class="linha-res">&nbsp;</span></span>
+    </div>
+    <div class="conta-linha">
+        <span class="q-num-h">Q06</span>
+        <span class="conta-expr">791&nbsp;<span class="sinal-sub">−</span>&nbsp;662&nbsp;<span class="igual">=</span>&nbsp;<span class="linha-res">&nbsp;</span></span>
+    </div>
+    <div class="conta-linha">
+        <span class="q-num-h">Q07</span>
+        <span class="conta-expr">75&nbsp;<span class="sinal-mul">×</span>&nbsp;4&nbsp;<span class="igual">=</span>&nbsp;<span class="linha-res">&nbsp;</span></span>
+    </div>
+    <div class="conta-linha">
+        <span class="q-num-h">Q08</span>
+        <span class="conta-expr">267&nbsp;<span class="sinal-div">÷</span>&nbsp;4&nbsp;<span class="igual">=</span>&nbsp;<span class="linha-res">&nbsp;</span></span>
+    </div>
+    <div class="conta-linha">
+        <span class="q-num-h">Q09</span>
+        <span class="conta-expr">459&nbsp;<span class="sinal-add">+</span>&nbsp;235&nbsp;<span class="igual">=</span>&nbsp;<span class="linha-res">&nbsp;</span></span>
+    </div>
+
+    </div>
+
+    <div class="page-break"></div>
+
+    <div class="gab-header">
+        <div class="gab-icon">✅</div>
+        <div><div class="gab-title">Gabarito</div>
+        <div class="gab-sub">Contas Mistas · Fácil · 9 questões</div></div>
+    </div>
+
+    <div class="grid-gab">
+    <div class="gab-item"><span class="gab-badge">Q01</span><span class="gab-expr">601 + 453 =</span><span class="gab-res">1054</span></div>
+    <div class="gab-item"><span class="gab-badge">Q02</span><span class="gab-expr">942 − 484 =</span><span class="gab-res">458</span></div>
+    <div class="gab-item"><span class="gab-badge">Q03</span><span class="gab-expr">46 × 2 =</span><span class="gab-res">92</span></div>
+    <div class="gab-item"><span class="gab-badge">Q04</span><span class="gab-expr">132 ÷ 7 =</span><span class="gab-res">18 (r.6)</span></div>
+    <div class="gab-item"><span class="gab-badge">Q05</span><span class="gab-expr">249 + 802 =</span><span class="gab-res">1051</span></div>
+    <div class="gab-item"><span class="gab-badge">Q06</span><span class="gab-expr">791 − 662 =</span><span class="gab-res">129</span></div>
+    <div class="gab-item"><span class="gab-badge">Q07</span><span class="gab-expr">75 × 4 =</span><span class="gab-res">300</span></div>
+    <div class="gab-item"><span class="gab-badge">Q08</span><span class="gab-expr">267 ÷ 4 =</span><span class="gab-res">66 (r.3)</span></div>
+    <div class="gab-item"><span class="gab-badge">Q09</span><span class="gab-expr">459 + 235 =</span><span class="gab-res">694</span></div>
+
+    </div>
+    <div class="footer">Gerado automaticamente · Atividade de Matemática · Contas Mistas (Fácil)</div>
+</body></html>
